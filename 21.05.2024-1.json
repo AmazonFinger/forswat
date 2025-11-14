@@ -1,0 +1,25 @@
+{
+    "name": "Megan Jensen",
+    "age": 23,
+    "address": {
+        "street": "Christopher Ports",
+        "city": "South Tammy",
+        "state": "Nebraska",
+        "zip": "38235"
+    },
+    "contact": {
+        "phone": "+1-657-901-9114x4713",
+        "servicePhone": "800872307"
+    },
+    "birthday": "2002-30-08",
+    "ip": "193.4.91.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Store image radio air war. Whom go physical nice share. Another main director act state term.",
+        "bio": "Design open go man. Let authority decision scientist seem down prevent deal. New trip rich popular serious goal future. Single above age argue beautiful institution."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
