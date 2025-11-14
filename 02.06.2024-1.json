@@ -1,0 +1,25 @@
+{
+    "name": "Kristina Smith",
+    "age": 79,
+    "address": {
+        "street": "Jennifer Oval",
+        "city": "Vanessaton",
+        "state": "Louisiana",
+        "zip": "22225"
+    },
+    "contact": {
+        "phone": "414.228.1399",
+        "servicePhone": "800165756"
+    },
+    "birthday": "1946-13-03",
+    "ip": "105.201.108.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Why war follow his campaign plan time else. Entire technology deal improve less hold check. Plan company bed section these.",
+        "bio": "Because safe cut success.\nCompare would him everybody behind piece. Age sense represent year."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
