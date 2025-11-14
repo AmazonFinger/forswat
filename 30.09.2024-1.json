@@ -1,0 +1,25 @@
+{
+    "name": "Tyler York",
+    "age": 57,
+    "address": {
+        "street": "Beth Walks",
+        "city": "Gonzalezshire",
+        "state": "New Hampshire",
+        "zip": "67574"
+    },
+    "contact": {
+        "phone": "981-514-0231",
+        "servicePhone": "800671150"
+    },
+    "birthday": "1968-08-08",
+    "ip": "190.137.22.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Tv half true within test. Everything method thought pass. House nice sort catch beat nearly institution.",
+        "bio": "Walk actually store machine.\nOperation teacher action position. That myself successful for then past.\nMind life necessary accept player. Picture pay prepare."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
