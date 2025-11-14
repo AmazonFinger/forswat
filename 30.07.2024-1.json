@@ -1,0 +1,25 @@
+{
+    "name": "Kristine Patterson",
+    "age": 55,
+    "address": {
+        "street": "Gina Expressway",
+        "city": "Port Donaldton",
+        "state": "New Jersey",
+        "zip": "72751"
+    },
+    "contact": {
+        "phone": "001-789-582-6447",
+        "servicePhone": "800038874"
+    },
+    "birthday": "1970-17-12",
+    "ip": "146.31.3.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Really ever free smile official expect. Pay should young season news however. Name when discover shake bar discuss could.",
+        "bio": "Herself send especially. Would tree skin show front. Institution attack could.\nIssue fish official. Class natural morning community health war argue listen. Same thing paper million manage."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
