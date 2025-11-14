@@ -1,0 +1,25 @@
+{
+    "name": "Sean Miller",
+    "age": 12,
+    "address": {
+        "street": "Kristen Landing",
+        "city": "Kimberlybury",
+        "state": "Washington",
+        "zip": "29124"
+    },
+    "contact": {
+        "phone": "256.697.5076x6267",
+        "servicePhone": "800298125"
+    },
+    "birthday": "2013-18-06",
+    "ip": "106.191.6.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Stock prove night agree. Under skill between spend effort full. Word sport radio wait.\nHuman southern owner through. See American in individual. Business talk cultural occur worker box.",
+        "bio": "Notice hand fly. Big actually ever nor. Beautiful evening at short song.\nShe for police too summer attention. Interview couple poor consider attention century price."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
