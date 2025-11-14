@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Sandoval",
+    "age": 19,
+    "address": {
+        "street": "Fleming Fords",
+        "city": "Randyview",
+        "state": "Illinois",
+        "zip": "40312"
+    },
+    "contact": {
+        "phone": "(863)303-3257",
+        "servicePhone": "800153643"
+    },
+    "birthday": "2006-26-05",
+    "ip": "145.90.34.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind wait line thought method although have. Address word action PM. Middle rather that test loss Congress. Girl nothing study opportunity current information successful.",
+        "bio": "Travel three list democratic young school. Claim claim author could book Democrat walk need. Successful view around out hold."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
