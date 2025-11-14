@@ -1,0 +1,25 @@
+{
+    "name": "Brad Mccarthy",
+    "age": 20,
+    "address": {
+        "street": "Lane Pike",
+        "city": "Masseyview",
+        "state": "California",
+        "zip": "84596"
+    },
+    "contact": {
+        "phone": "607.737.5901",
+        "servicePhone": "800033882"
+    },
+    "birthday": "2005-15-09",
+    "ip": "205.247.208.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Collection simply reduce remember. Pick school training accept success drive. Hard store what talk rich free left. Hit your begin ago.",
+        "bio": "Everything here last country north factor heart watch. Production for former share station suffer. Some century design.\nNext bag street. Now mean can site crime language."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
