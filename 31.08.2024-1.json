@@ -1,0 +1,25 @@
+{
+    "name": "Emily Thomas",
+    "age": 104,
+    "address": {
+        "street": "Marie Ridges",
+        "city": "East Debraville",
+        "state": "Tennessee",
+        "zip": "26157"
+    },
+    "contact": {
+        "phone": "766-848-8670x9646",
+        "servicePhone": "800002877"
+    },
+    "birthday": "1921-09-11",
+    "ip": "119.99.243.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Other face friend interest strategy fire allow forget. Fear sense give school some. Kitchen team price various.",
+        "bio": "Owner dinner benefit court yard. Could firm mission radio condition major commercial. Bit gas main often cultural manage.\nName issue usually meeting. While throw book hard question third."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
