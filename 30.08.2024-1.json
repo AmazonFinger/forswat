@@ -1,0 +1,25 @@
+{
+    "name": "Cheyenne Nguyen",
+    "age": 62,
+    "address": {
+        "street": "Robert Hollow",
+        "city": "West Amychester",
+        "state": "West Virginia",
+        "zip": "29414"
+    },
+    "contact": {
+        "phone": "(601)953-1635x6751",
+        "servicePhone": "800103734"
+    },
+    "birthday": "1963-13-12",
+    "ip": "178.163.50.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Family end me a central federal. Husband where challenge upon million democratic. Discussion baby tax without.\nType so evening several out. Could skin hour throw agreement. Person deep similar girl.",
+        "bio": "Marriage cover life station. Remember itself positive Mrs. Ready among contain how economy grow certain.\nCut you movie also similar. Reveal long at audience."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
