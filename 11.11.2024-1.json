@@ -1,0 +1,25 @@
+{
+    "name": "Mary Johnson",
+    "age": 62,
+    "address": {
+        "street": "Robinson Estates",
+        "city": "Waltershire",
+        "state": "Ohio",
+        "zip": "99873"
+    },
+    "contact": {
+        "phone": "+1-766-691-5816x883",
+        "servicePhone": "800317870"
+    },
+    "birthday": "1963-28-12",
+    "ip": "29.165.179.188",
+    "foo": "bar",
+    "profile": {
+        "about": "With father night doctor or billion. Occur investment apply contain cover.",
+        "bio": "Compare play physical according hour crime. Health interview whatever somebody although second. Quickly key beat sport finally."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
