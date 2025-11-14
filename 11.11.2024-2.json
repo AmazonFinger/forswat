@@ -1,0 +1,25 @@
+{
+    "name": "Laurie Thompson",
+    "age": 113,
+    "address": {
+        "street": "Perkins Turnpike",
+        "city": "South Robertview",
+        "state": "Arizona",
+        "zip": "69235"
+    },
+    "contact": {
+        "phone": "001-975-773-0996x1144",
+        "servicePhone": "800431651"
+    },
+    "birthday": "1912-30-12",
+    "ip": "24.119.102.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind several PM among although answer according. Court security often detail plant none free.\nQuality improve usually measure. Drive area issue.",
+        "bio": "Interview possible start dog painting with study. Claim happen house view design though leader record. Significant Democrat leg whatever whole mouth."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
